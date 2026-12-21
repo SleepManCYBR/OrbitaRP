@@ -348,3 +348,5 @@ html.mo .card,html.mo .bar,html.mo .search input,html.mo .chips,html.mo .cta,htm
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+.rt,.intro{white-space:pre-line}
+.intro{margin:4px 12px 14px;font-size:15px;color:var(--mute)}
