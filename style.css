@@ -72,7 +72,9 @@ h1 .rp{display:inline-block;padding:0 .08em .06em 0;margin-right:-.08em;backgrou
 .btn.sm{height:46px;padding:0 24px;font-size:16px}
 .btn{transition:scale .5s var(--spring),filter .3s,background-color .3s,box-shadow .4s}
 .btn svg.i{transition:transform .5s var(--spring)}
-.btn:active{scale:.97}
+.btn:active{filter:brightness(1.15)}
+[data-spring]{touch-action:none!important;-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+.lang{touch-action:none}
 .btn[disabled]{opacity:.35;pointer-events:none}
 
 .rise{animation:rise .9s var(--ease) backwards;animation-delay:calc(var(--d,0)*80ms + .1s);animation-play-state:paused}
@@ -102,6 +104,10 @@ h1{margin-top:0;font-size:clamp(44px,9vw,76px);line-height:1;font-weight:800;let
 .chips .pill{position:absolute;top:4px;left:0;height:calc(100% - 8px);width:0;border-radius:999px;background:rgba(160,195,255,.16);box-shadow:inset 0 0 0 .5px rgba(160,195,255,.3),0 3px 12px rgba(0,0,0,.35);transition:transform .6s var(--ease),width .6s var(--ease)}
 .chips button{position:relative;z-index:1;flex:none;padding:9px 17px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mute);transition:color .3s}
 .chips button.on{color:#fff}
+.chips button{transition:color .3s,scale .4s var(--spring)}
+.chips button:active{scale:1.12}
+.row.sub{padding-left:34px}
+.upd{margin:14px 12px 4px;font-size:13px;color:var(--dim)}
 
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .card{--mx:50%;--my:0%;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:160px;padding:20px;border-radius:26px;text-align:left;overflow:hidden;isolation:isolate;background:rgba(105,158,255,0.1);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);transition:transform .6s var(--ease),background .4s}
@@ -117,7 +123,7 @@ h1{margin-top:0;font-size:clamp(44px,9vw,76px);line-height:1;font-weight:800;let
 .cnt{font-size:14px;font-weight:500;color:var(--mute)}
 .cnt.hit{color:#6aa8ff;font-weight:600}
 .chev{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:15px;color:var(--mute);background:rgba(105,158,255,0.115);transition:transform .5s var(--spring),background .3s,color .3s}
-.card:active{transform:scale(.97);transition-duration:.2s}
+.card:active{transform:scale(1.03);transition-duration:.2s}
 @media(hover:hover){
   .card:hover{transform:translateY(-3px);background:rgba(105,158,255,0.12)}
   .card:hover::after{opacity:1}
@@ -129,7 +135,7 @@ h1{margin-top:0;font-size:clamp(44px,9vw,76px);line-height:1;font-weight:800;let
 .tgsec{padding-top:10px}
 .cta{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:30px;background:rgba(105,158,255,0.1);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);transition:transform .5s var(--ease),background .3s}
 .cta:hover{background:rgba(105,158,255,0.125)}
-.cta:active{transform:scale(.98)}
+.cta:active{transform:scale(1.03)}
 .cta-t{flex:1;display:grid;gap:2px;color:var(--mute);font-size:15px}
 .cta-t strong{font-size:18px;font-weight:650;letter-spacing:-.02em;color:#fff}
 .cta-go{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:23px;color:#fff;background:linear-gradient(180deg,#3fb0f5,#1d8fe0)}
@@ -152,7 +158,6 @@ footer{padding:20px 20px calc(36px + env(safe-area-inset-bottom));text-align:cen
 .sh-head p{margin-top:3px;font-size:14px;font-weight:500;color:var(--mute)}
 .x{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:18px;color:var(--mute);background:rgba(105,158,255,0.145);transition:transform .4s var(--spring),background .3s}
 .x:hover{background:rgba(160,195,255,.18)}
-.x:active{transform:scale(.88)}
 .sh-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:2px 14px 12px;-webkit-overflow-scrolling:touch}
 .gh{margin:14px 0 8px 12px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
 .list{border-radius:22px;background:rgba(105,158,255,0.1);overflow:hidden}
